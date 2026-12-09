@@ -154,6 +154,20 @@ python -m streamlit run app.py
 - SQL database integration.
 - Category-level profitability analysis.
 - Interactive natural-language business questions.
+- The analysis uses a third-party Blinkit case study dataset.
+
+
+The original source and redistribution licence could not
+be verified. Raw datasets are therefore not included.
+
+To run the application locally, obtain the following
+compatible CSV files and place them in the project folder:
+
+- blinkit_products.csv
+- blinkit_order_items.csv
+
+This is an independent educational project and is not
+affiliated with Blinkit.
 
 ## Author
 
