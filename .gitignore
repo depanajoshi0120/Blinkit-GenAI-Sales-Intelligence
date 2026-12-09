@@ -1,0 +1,21 @@
+# Sensitive credentials
+.env
+.env.*
+.streamlit/secrets.toml
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+.venv/
+
+# Editor settings
+.vscode/
+
+# Generated reports
+blinkit_management_report.md
